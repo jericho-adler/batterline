@@ -1,0 +1,12 @@
+[Desktop Entry]
+Type=Application
+Name=Batterline
+GenericName=Pancake printer
+Comment=Design pancakes and pour them on the PancakeBot
+Exec=@REPO@/host/desktop/launch-batterline.sh
+Icon=batterline
+Terminal=false
+Categories=Graphics;
+Keywords=pancake;pancakebot;batter;klipper;printer;
+StartupNotify=true
+StartupWMClass=Batterline

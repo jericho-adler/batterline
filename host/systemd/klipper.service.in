@@ -1,0 +1,17 @@
+[Unit]
+Description=Klipper 3D printer firmware host (PancakeBot)
+After=network-online.target
+Wants=udev.target
+
+[Service]
+Type=simple
+User=@USER@
+SupplementaryGroups=dialout
+RemainAfterExit=yes
+WorkingDirectory=@HOME@/klipper
+ExecStart=@HOME@/klippy-env/bin/python @HOME@/klipper/klippy/klippy.py @HOME@/printer_data/config/printer.cfg -I @HOME@/printer_data/comms/klippy.serial -l @HOME@/printer_data/logs/klippy.log -a @HOME@/printer_data/comms/klippy.sock
+Restart=always
+RestartSec=10
+
+[Install]
+WantedBy=multi-user.target

@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 160" width="1280" height="320">
+  <rect width="640" height="160" fill="#fff"/>
+  <text x="20" y="128" font-family="DejaVu Sans, Arial, sans-serif" font-weight="bold" font-size="120" fill="#c98a3c" stroke="#3b2210" stroke-width="8" paint-order="stroke">MERC</text>
+  <path d="M560 22 l16 36 40 4 -30 27 9 39 -35 -20 -35 20 9 -39 -30 -27 40 -4z" fill="#c98a3c" stroke="#3b2210" stroke-width="8" stroke-linejoin="round"/>
+</svg>

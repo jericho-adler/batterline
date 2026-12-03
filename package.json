@@ -1,0 +1,12 @@
+{
+  "name": "batterline",
+  "version": "1.0.0",
+  "description": "Turn images into PancakeBot GCode",
+  "scripts": {
+    "test": "node test/core.test.mjs && node test/coverage.mjs",
+    "start": "python3 -m http.server 8000"
+  },
+  "author": "",
+  "license": "Apache-2.0",
+  "type": "module"
+}

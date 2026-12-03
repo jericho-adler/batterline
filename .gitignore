@@ -1,0 +1,14 @@
+# editor / OS
+.DS_Store
+*.swp
+*~
+# backups and scratch
+*.orig
+*.bak
+*.bak-*
+test/out/
+node_modules/
+__pycache__/
+# runtime state, never commit
+pancakebot_variables.cfg
+pancakebot-stock*.hex
