@@ -11,7 +11,7 @@
 > [!NOTE]
 > **This project is entirely vibe coded with [Claude](https://claude.ai).** Every line
 > of code, config and documentation here was written by Claude (Claude Code)
-> from plain-language requests, then tried out on a real PancakeBot.
+> from plain-language requests, then tried out on a real PancakeBot. Don't hate me, I can't code :(
 
 <p align="center">
   <img src="docs/screenshots/main.png" alt="Batterline with the teddy sample traced, bot controls along the top" width="900">
