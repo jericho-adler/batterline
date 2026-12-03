@@ -1,8 +1,21 @@
-# Batterline
+<p align="center">
+  <img src="img/icon.svg" alt="Batterline logo" width="160" height="160">
+</p>
 
-![Batterline](img/icon-192.png)
+<h1 align="center">Batterline</h1>
 
-Design a pancake from any picture and pour it on a **PancakeBot**, from one app.
+<p align="center">
+  Design a pancake from any picture and pour it on a <b>PancakeBot</b>, from one app.
+</p>
+
+> [!NOTE]
+> **This project is entirely vibe coded with [Claude](https://claude.ai).** Every line
+> of code, config and documentation here was written by Claude (Claude Code)
+> from plain-language requests, then tried out on a real PancakeBot.
+
+<p align="center">
+  <img src="docs/screenshots/main.png" alt="Batterline with the teddy sample traced, bot controls along the top" width="900">
+</p>
 
 This repo is Batterline (picture → PancakeBot G-code, in the browser) plus
 everything needed to drive a PancakeBot with [Klipper](https://www.klipper3d.org/):
@@ -20,6 +33,23 @@ everything needed to drive a PancakeBot with [Klipper](https://www.klipper3d.org
   desktop app launcher.
 
 **→ Start with [INSTALL.md](INSTALL.md).**
+
+## Screenshots
+
+**Live tab during a print.** The progress bar shows time elapsed and left; on the
+griddle, poured batter is in colour, the rest faint, and the red crosshair is the
+nozzle (red while pouring).
+
+<p align="center">
+  <img src="docs/screenshots/live.png" alt="Live tab at 57%, with progress bar and the nozzle crosshair on the teddy" width="900">
+</p>
+
+**Toolpaths.** Solid lines pour batter, dashed lines are travel, dots are where
+the pump starts. Fills are zigzag by default.
+
+<p align="center">
+  <img src="docs/screenshots/toolpaths.png" alt="Toolpaths view of the teddy with zigzag fills" width="900">
+</p>
 
 | Folder | |
 |---|---|
